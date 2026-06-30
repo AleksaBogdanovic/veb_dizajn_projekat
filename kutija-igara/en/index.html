@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kutija Igara — Board Game Shop</title>
+<meta name="description" content="Kutija Igara — a board game shop in Belgrade. Browse our catalog of family, strategy, and party games, rate them, and order online.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg navbar-dark container py-2">
+    <a class="navbar-brand" href="index.html">
+      <img src="../img/logo.svg" alt="Kutija Igara shop logo" width="44" height="44">
+      <span>
+        <span class="brand-text">Kutija Igara</span>
+        <span class="brand-sub">Play. Laugh. Win.</span>
+      </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="gallery.html" id="dropdownGallery" role="button" data-bs-toggle="dropdown" aria-expanded="false">Gallery</a>
+          <ul class="dropdown-menu" aria-labelledby="dropdownGallery">
+            <li><a class="dropdown-item" href="gallery.html#shop">Shop photos</a></li>
+            <li><a class="dropdown-item" href="gallery.html#games-photo">Game photos</a></li>
+            <li><a class="dropdown-item" href="gallery.html#video">Video gallery</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="catalog-family.html" id="dropdownCatalog" role="button" data-bs-toggle="dropdown" aria-expanded="false">Catalog</a>
+          <ul class="dropdown-menu" aria-labelledby="dropdownCatalog">
+            <li><a class="dropdown-item" href="catalog-family.html">Family games</a></li>
+            <li><a class="dropdown-item" href="catalog-strategy.html">Strategy games</a></li>
+            <li><a class="dropdown-item" href="catalog-party.html">Party games</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="my-account.html">My account</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about-us.html">About us</a>
+        </li>
+        <li class="nav-item ms-lg-2">
+          <a class="nav-link cart-icon-link" href="my-account.html" aria-label="Cart">
+            🛒<span class="cart-badge" aria-label="Number of items in cart">0</span>
+          </a>
+        </li>
+        <li class="nav-item lang-switch ms-lg-2 d-flex">
+          <a href="../index.html" lang="sr">SR</a>
+          <span class="text-white-50 mx-1">/</span>
+          <a href="index.html" class="active" lang="en" aria-current="true">EN</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <section class="hero">
+    <div class="container py-5">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6">
+          <span class="nalepnica">Board game shop</span>
+          <h1>Every box holds<br>a new evening.</h1>
+          <p class="lead">From family games on a Sunday afternoon to epic strategic battles that last till midnight — find the game that brings your people back to the table.</p>
+          <div class="d-flex gap-3 flex-wrap mt-4">
+            <a href="catalog-family.html" class="btn-cigla">Browse catalog</a>
+            <a href="about-us.html" class="btn btn-outline-kutija">About the shop</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="../img/hero.svg" alt="Illustration of stacked board game boxes" class="hero-art w-100">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="breadcrumb-wrap">
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item active" aria-current="page">Home</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title-row">
+        <div>
+          <span class="nalepnica">Limited time</span>
+          <h2>Current deals and discounts</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <div class="kartica-body">
+              <h3>−20% on strategy games</h3>
+              <p class="kartica-desc">The entire strategy shelf at reduced prices until the end of the month. A great chance to grab "Terraforming Mars".</p>
+              <a href="catalog-strategy.html" class="btn btn-outline-kutija mt-2 align-self-start">View offer</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <div class="kartica-body">
+              <h3>Buy 2, get the 3rd free</h3>
+              <p class="kartica-desc">Valid on all party games — perfect chance to round out your collection for your next game night with friends.</p>
+              <a href="catalog-party.html" class="btn btn-outline-kutija mt-2 align-self-start">View offer</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <div class="kartica-body">
+              <h3>Free shipping</h3>
+              <p class="kartica-desc">All orders over 5,000 RSD ship free anywhere within Belgrade.</p>
+              <a href="catalog-family.html" class="btn btn-outline-kutija mt-2 align-self-start">View offer</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#EFE9D8;">
+    <div class="container">
+      <div class="section-title-row">
+        <div>
+          <span class="nalepnica">Calendar</span>
+          <h2>Upcoming tournaments and events</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <div class="kartica-body">
+              <span class="kartica-meta">📅 JULY 12, 2026</span>
+              <h3>Carcassonne tournament</h3>
+              <p class="kartica-desc">Sign up for our summer Carcassonne tournament — prizes for the top three and snacks for everyone.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <div class="kartica-body">
+              <span class="kartica-meta">📅 JULY 26, 2026</span>
+              <h3>Codenames night</h3>
+              <p class="kartica-desc">A team showdown of word association. Form a team of two and compete for the title of best spymasters.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <div class="kartica-body">
+              <span class="kartica-meta">📅 AUGUST 9, 2026</span>
+              <h3>BoardCon festival</h3>
+              <p class="kartica-desc">Kutija Igara is once again a partner of the biggest regional board game festival. See you at our booth!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title-row">
+        <div>
+          <span class="nalepnica">Fresh on the shelf</span>
+          <h2>New games in stock</h2>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <img src="../img/games/twilight-imperium.svg" class="kartica-img" alt="Box of Twilight Imperium" loading="lazy">
+            <div class="kartica-body">
+              <h3>Twilight Imperium</h3>
+              <p class="kartica-desc">An epic space 4X strategy game of conquest, diplomacy, and trade.</p>
+              <a href="game-ratovi-zvezda.html" class="btn btn-outline-kutija mt-auto align-self-start">Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <img src="../img/games/dixit.svg" class="kartica-img" alt="Box of Dixit" loading="lazy">
+            <div class="kartica-body">
+              <h3>Dixit</h3>
+              <p class="kartica-desc">An imaginative guessing game played with dreamlike illustrated cards.</p>
+              <a href="game-dixit.html" class="btn btn-outline-kutija mt-auto align-self-start">Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <img src="../img/games/taboo.svg" class="kartica-img" alt="Box of Taboo" loading="lazy">
+            <div class="kartica-body">
+              <h3>Taboo</h3>
+              <p class="kartica-desc">Explain a word to your team while avoiding five forbidden words.</p>
+              <a href="game-tabu.html" class="btn btn-outline-kutija mt-auto align-self-start">Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#EFE9D8;">
+    <div class="container">
+      <div class="section-title-row">
+        <div>
+          <span class="nalepnica">Customer votes</span>
+          <h2>Top three rated games</h2>
+        </div>
+      </div>
+      <div id="top3-kontejner" class="row g-4">
+        <div class="col-12 text-center text-muted py-4">Loading ratings...</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="baner-traka">
+    <div class="container">
+      <p class="text-center small text-muted mb-3">In partnership with</p>
+      <div class="row g-4 justify-content-center align-items-center">
+        <div class="col-6 col-md-4 text-center"><a href="https://www.boardgamegeek.com" target="_blank" rel="noopener"><img src="../img/banners/banner-1.svg" alt="Serbian Board Game Enthusiasts Association"></a></div>
+        <div class="col-6 col-md-4 text-center"><a href="https://www.boardgamegeek.com" target="_blank" rel="noopener"><img src="../img/banners/banner-2.svg" alt="BoardCon board game festival"></a></div>
+        <div class="col-6 col-md-4 text-center"><a href="https://www.boardgamegeek.com" target="_blank" rel="noopener"><img src="../img/banners/banner-3.svg" alt="Publisher Severna Zvezda Games"></a></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <h5>Kutija Igara</h5>
+        <p class="small mb-2">A board game shop in the heart of Belgrade — settle an island, build an empire, or just brighten an evening with friends.</p>
+        <p class="small mb-0">📍 Bulevar Kralja Aleksandra 73, Belgrade</p>
+        <p class="small mb-0">📞 +381 11 234 5678</p>
+        <p class="small">✉️ info@kutijaigara.rs</p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5>Navigation</h5>
+        <ul class="list-unstyled small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catalog-family.html">Catalog</a></li>
+          <li><a href="my-account.html">My account</a></li>
+          <li><a href="about-us.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5>Categories</h5>
+        <ul class="list-unstyled small">
+          <li><a href="catalog-family.html">Family games</a></li>
+          <li><a href="catalog-strategy.html">Strategy games</a></li>
+          <li><a href="catalog-party.html">Party games</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5>Opening hours</h5>
+        <p class="small mb-1">Mon – Fri: 10:00 AM – 9:00 PM</p>
+        <p class="small mb-1">Saturday: 10:00 AM – 6:00 PM</p>
+        <p class="small">Sunday: closed</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      Copyright 2026, Kutija Igara — Department of Software Engineering, School of Electrical Engineering, University of Belgrade
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/games-embedded.js"></script>
+<script src="../js/games-data.js"></script>
+<script src="../js/ratings.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/common.js"></script>
+<script>
+  (async function () {
+    const kontejner = document.getElementById("top3-kontejner");
+    try {
+      const podaci = await ucitajIgre("../data/games.json");
+      const sve = sveIgrePlitko(podaci);
+
+      let ocenjene = sve
+        .map((g) => ({ igra: g, prosek: prosecnaOcena(g.id), broj: brojOcena(g.id) }))
+        .filter((x) => x.broj > 0)
+        .sort((a, b) => b.prosek - a.prosek);
+
+      let top3;
+      if (ocenjene.length >= 3) {
+        top3 = ocenjene.slice(0, 3);
+      } else {
+        const defaultIds = ["katan", "terraformiranje-marsa", "kodne-imena"];
+        top3 = defaultIds.map((id) => {
+          const igra = sve.find((g) => g.id === id);
+          return { igra, prosek: prosecnaOcena(id), broj: brojOcena(id) };
+        });
+      }
+
+      kontejner.innerHTML = top3.map(({ igra, prosek, broj }) => `
+        <div class="col-md-4">
+          <div class="kartica-igre">
+            <img src="../img/${igra.img.startsWith('games/') ? igra.img : 'games/' + igra.img}" class="kartica-img" alt="Box of ${igra.name.en}" loading="lazy">
+            <div class="kartica-body">
+              <h3>${igra.name.en}</h3>
+              <div class="mb-1">${htmlZvezdice(prosek)} <span class="text-muted small">(${broj} rating${broj === 1 ? '' : 's'})</span></div>
+              <p class="kartica-desc">${igra.shortDesc.en}</p>
+              <div class="kartica-footer">
+                <span class="cena">${formatirajCenu(igra.price, 'en')}</span>
+                <a href="game-${igra.id}.html" class="btn btn-outline-kutija btn-sm">Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    } catch (e) {
+      console.error(e);
+      kontejner.innerHTML = '<div class="col-12 text-center text-muted">We could not display game ratings right now.</div>';
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="281" viewBox="0 0 500 281">
+<rect width="500" height="281" fill="#9B2C2C"/>
+<circle cx="250" cy="120" r="40" fill="#F7F3E9" opacity="0.9"/>
+<polygon points="238,100 238,140 272,120" fill="#9B2C2C"/>
+<text x="50%" y="220" font-family="Georgia, serif" font-size="18" fill="#F7F3E9" text-anchor="middle">Najava turnira 2026</text>
+</svg>

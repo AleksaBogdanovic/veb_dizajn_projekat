@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#1B4332"/>
+<rect x="80" y="120" width="220" height="220" rx="6" fill="#9B2C2C" transform="rotate(-8 190 230)"/>
+<rect x="340" y="80" width="240" height="240" rx="6" fill="#D4A24C" transform="rotate(5 460 200)"/>
+<rect x="560" y="180" width="200" height="200" rx="6" fill="#F7F3E9" transform="rotate(-4 660 280)"/>
+<circle cx="200" cy="450" r="40" fill="#D4A24C"/>
+<circle cx="320" cy="470" r="28" fill="#9B2C2C"/>
+<rect x="600" y="420" width="60" height="60" rx="8" fill="#F7F3E9" transform="rotate(20 630 450)"/>
+<text x="450" y="560" font-family="Georgia, serif" font-size="28" fill="#F7F3E9" text-anchor="middle" opacity="0.5">PLACEHOLDER HERO ILUSTRACIJA</text>
+</svg>

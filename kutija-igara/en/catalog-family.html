@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family games — Kutija Igara</title>
+<meta name="description" content="Browse family board games at Kutija Igara — Catan, Carcassonne, Dixit and more. Sort, search, and order online.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg navbar-dark container py-2">
+    <a class="navbar-brand" href="index.html">
+      <img src="../img/logo.svg" alt="Kutija Igara shop logo" width="44" height="44">
+      <span>
+        <span class="brand-text">Kutija Igara</span>
+        <span class="brand-sub">Play. Laugh. Win.</span>
+      </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="gallery.html" id="dropdownGallery" role="button" data-bs-toggle="dropdown" aria-expanded="false">Gallery</a>
+          <ul class="dropdown-menu" aria-labelledby="dropdownGallery">
+            <li><a class="dropdown-item" href="gallery.html#shop">Shop photos</a></li>
+            <li><a class="dropdown-item" href="gallery.html#games-photo">Game photos</a></li>
+            <li><a class="dropdown-item" href="gallery.html#video">Video gallery</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="catalog-family.html" id="dropdownCatalog" role="button" data-bs-toggle="dropdown" aria-expanded="false">Catalog</a>
+          <ul class="dropdown-menu" aria-labelledby="dropdownCatalog">
+            <li><a class="dropdown-item active" href="catalog-family.html">Family games</a></li>
+            <li><a class="dropdown-item" href="catalog-strategy.html">Strategy games</a></li>
+            <li><a class="dropdown-item" href="catalog-party.html">Party games</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="my-account.html">My account</a></li>
+        <li class="nav-item"><a class="nav-link" href="about-us.html">About us</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="nav-link cart-icon-link" href="my-account.html" aria-label="Cart">🛒<span class="cart-badge" aria-label="Number of items in cart">0</span></a>
+        </li>
+        <li class="nav-item lang-switch ms-lg-2 d-flex">
+          <a href="../katalog-porodicne.html" lang="sr">SR</a>
+          <span class="text-white-50 mx-1">/</span>
+          <a href="catalog-family.html" class="active" lang="en" aria-current="true">EN</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<div class="breadcrumb-wrap">
+  <div class="container">
+    <nav aria-label="Breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="catalog-family.html">Catalog</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Family</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<main id="main-content">
+  <section class="section">
+    <div class="container">
+      <span class="nalepnica">Catalog</span>
+      <h1 class="mb-2">Family games</h1>
+      <p class="text-muted mb-4" style="max-width:640px;">Games that bring every generation to the same table — easy rules, quick setup, and plenty of reasons to laugh.</p>
+
+      <form class="filter-bar" role="search" onsubmit="return false;">
+        <div class="flex-grow-1" style="min-width:220px;">
+          <label for="pretraga-igre">Search by name</label>
+          <input type="search" id="pretraga-igre" class="form-control" placeholder="E.g. Catan...">
+        </div>
+        <div>
+          <label for="sortiranje-igre">Sort by</label>
+          <select id="sortiranje-igre" class="form-select">
+            <option value="naziv-az">Name (A–Z)</option>
+            <option value="naziv-za">Name (Z–A)</option>
+            <option value="cena-rastuce">Price (low to high)</option>
+            <option value="cena-opadajuce">Price (high to low)</option>
+          </select>
+        </div>
+        <div class="ms-auto">
+          <button type="button" id="preuzmi-pdf" class="btn-zlatno">📄 Download catalog</button>
+        </div>
+      </form>
+
+      <p id="broj-rezultata" class="text-muted small mb-3" role="status" aria-live="polite"></p>
+
+      <div id="kartice-igara" class="row g-4">
+        <div class="col-12 text-center text-muted py-4">Loading games...</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-4">
+        <h5>Kutija Igara</h5>
+        <p class="small mb-2">A board game shop in the heart of Belgrade — settle an island, build an empire, or just brighten an evening with friends.</p>
+        <p class="small mb-0">📍 Bulevar Kralja Aleksandra 73, Belgrade</p>
+        <p class="small mb-0">📞 +381 11 234 5678</p>
+        <p class="small">✉️ info@kutijaigara.rs</p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5>Navigation</h5>
+        <ul class="list-unstyled small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="catalog-family.html">Catalog</a></li>
+          <li><a href="my-account.html">My account</a></li>
+          <li><a href="about-us.html">About us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h5>Categories</h5>
+        <ul class="list-unstyled small">
+          <li><a href="catalog-family.html">Family games</a></li>
+          <li><a href="catalog-strategy.html">Strategy games</a></li>
+          <li><a href="catalog-party.html">Party games</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h5>Opening hours</h5>
+        <p class="small mb-1">Mon – Fri: 10:00 AM – 9:00 PM</p>
+        <p class="small mb-1">Saturday: 10:00 AM – 6:00 PM</p>
+        <p class="small">Sunday: closed</p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      Copyright 2026, Kutija Igara — Department of Software Engineering, School of Electrical Engineering, University of Belgrade
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="../js/games-embedded.js"></script>
+<script src="../js/games-data.js"></script>
+<script src="../js/ratings.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/pdf-katalog.js"></script>
+<script src="../js/catalog.js"></script>
+<script>
+  inicijalizujKatalog({
+    groupKey: "porodicne",
+    jezik: "en",
+    jsonPutanja: "../data/games.json",
+    kontejnerId: "kartice-igara",
+    detaljPrefiks: "game-",
+    imgPrefiks: "../img/"
+  });
+</script>
+</body>
+</html>
